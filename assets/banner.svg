@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a1229"/>
+      <stop offset="0.42" stop-color="#1b2347"/>
+      <stop offset="0.6" stop-color="#7a2e3a"/>
+      <stop offset="0.8" stop-color="#d8642c"/>
+      <stop offset="1" stop-color="#f4b05e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="0.6" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff7a2f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.45" stop-color="#e3b448"/>
+      <stop offset="1" stop-color="#9a6b1f"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3c30"/>
+      <stop offset="1" stop-color="#211912"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feColorMatrix type="saturate" values="0"/><feBlend in="SourceGraphic" mode="multiply"/></filter>
+    <clipPath id="frame"><rect width="1200" height="400" rx="18"/></clipPath>
+    <style>
+      .star{animation:tw 3s ease-in-out infinite}
+      .s2{animation-delay:1s}.s3{animation-delay:2s}
+      @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+      .snow{animation:fall 7s linear infinite}
+      .d1{animation-delay:-2s}.d2{animation-delay:-4s}.d3{animation-delay:-5.5s}
+      @keyframes fall{from{transform:translate(0,-40px)}to{transform:translate(-30px,420px)}}
+      .flame{transform-box:fill-box;transform-origin:50% 100%;animation:fl .35s ease-in-out infinite alternate}
+      .f2{animation-duration:.45s}
+      @keyframes fl{from{transform:scale(1,1)}to{transform:scale(.85,1.2)}}
+      .glow{animation:gl 1.2s ease-in-out infinite alternate}
+      @keyframes gl{from{opacity:.5}to{opacity:1}}
+      .bird{animation:fly 14s linear infinite}
+      @keyframes fly{from{transform:translate(1250px,0)}to{transform:translate(620px,-30px)}}
+      .wing{transform-box:fill-box;transform-origin:50% 100%;animation:flap .5s ease-in-out infinite alternate}
+      @keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(-.6)}}
+      .mill{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .needle{transform-box:fill-box;transform-origin:center;animation:wob 4s ease-in-out infinite}
+      @keyframes wob{0%,100%{transform:rotate(-25deg)}50%{transform:rotate(30deg)}}
+      .sub{font-family:Georgia,'Times New Roman',serif;fill:#f3dfb3;font-size:20px;letter-spacing:2px}
+      .title{font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:56px;letter-spacing:6px}
+      .reveal{animation:rv 1.6s ease-out both}
+      @keyframes rv{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+      .tag{font-family:'Courier New',monospace;font-size:15px;fill:#e3b448;letter-spacing:3px}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#sky)"/>
+
+    <!-- ===== Mundo 1: montañas heladas y ruinas antiguas ===== -->
+    <g fill="#fff">
+      <circle class="star" cx="40" cy="40" r="1.6"/><circle class="star s2" cx="120" cy="80" r="1.2"/>
+      <circle class="star s3" cx="190" cy="30" r="1.8"/><circle class="star" cx="270" cy="70" r="1.1"/>
+      <circle class="star s2" cx="340" cy="25" r="1.5"/><circle class="star s3" cx="420" cy="60" r="1.2"/>
+      <circle class="star" cx="490" cy="35" r="1.4"/><circle class="star s2" cx="80" cy="130" r="1"/>
+    </g>
+    <circle cx="150" cy="70" r="22" fill="#e9ecf5" opacity=".9"/>
+    <circle cx="160" cy="64" r="20" fill="#0e1630"/>
+    <polygon points="0,400 0,250 80,170 140,215 230,105 320,205 380,160 470,235 560,195 650,285 650,400" fill="#27355a"/>
+    <polygon points="230,105 206,140 220,134 232,148 246,132 258,142" fill="#e8eef9"/>
+    <polygon points="80,170 63,190 76,186 86,196 98,186" fill="#e8eef9"/>
+    <polygon points="380,160 364,178 376,175 386,184 398,175" fill="#e8eef9"/>
+    <polygon points="0,400 0,300 60,265 150,300 260,255 360,300 450,280 560,320 640,310 680,400" fill="#18223f"/>
+    <!-- ruinas -->
+    <g fill="#120f12">
+      <rect x="40" y="345" width="200" height="55"/>
+      <rect x="60" y="322" width="160" height="25"/>
+      <rect x="82" y="300" width="116" height="24"/>
+      <polygon points="96,300 140,268 184,300"/>
+      <rect x="128" y="352" width="24" height="48" fill="#2a1f17"/>
+      <rect x="260" y="318" width="16" height="82"/><rect x="254" y="312" width="28" height="8"/>
+      <rect x="300" y="340" width="16" height="60"/><rect x="294" y="334" width="28" height="8"/>
+    </g>
+    <!-- antorchas -->
+    <g>
+      <circle class="glow" cx="66" cy="300" r="34" fill="url(#glow)"/>
+      <rect x="63" y="304" width="6" height="22" fill="#3b2716"/>
+      <path class="flame" d="M66 282 C58 292 59 302 66 305 C73 302 74 292 66 282Z" fill="#ff9a2e"/>
+      <path class="flame f2" d="M66 290 C62 296 63 302 66 303 C69 302 70 296 66 290Z" fill="#ffe27a"/>
+      <circle class="glow" cx="214" cy="300" r="34" fill="url(#glow)"/>
+      <rect x="211" y="304" width="6" height="22" fill="#3b2716"/>
+      <path class="flame f2" d="M214 282 C206 292 207 302 214 305 C221 302 222 292 214 282Z" fill="#ff9a2e"/>
+      <path class="flame" d="M214 290 C210 296 211 302 214 303 C217 302 218 296 214 290Z" fill="#ffe27a"/>
+    </g>
+    <!-- nieve -->
+    <g fill="#fff" opacity=".85">
+      <circle class="snow" cx="60" cy="0" r="2"/><circle class="snow d1" cx="150" cy="0" r="1.5"/>
+      <circle class="snow d2" cx="240" cy="0" r="2.2"/><circle class="snow d3" cx="330" cy="0" r="1.6"/>
+      <circle class="snow d1" cx="420" cy="0" r="2"/><circle class="snow d2" cx="500" cy="0" r="1.4"/>
+      <circle class="snow d3" cx="110" cy="0" r="1.2"/><circle class="snow" cx="380" cy="0" r="1.8"/>
+    </g>
+
+    <!-- ===== Mundo 2: desierto del oeste al atardecer ===== -->
+    <circle cx="990" cy="250" r="120" fill="url(#sun)"/>
+    <circle cx="990" cy="250" r="58" fill="#ffd27a" opacity=".9"/>
+    <path d="M570,400 L640,330 L660,305 L700,305 L712,262 L830,262 L842,305 L905,305 L915,280 L990,280 L1000,305 L1200,305 L1200,400Z" fill="#7a2e22"/>
+    <path d="M610,400 L660,345 L760,330 L860,350 L980,335 L1100,348 L1200,330 L1200,400Z" fill="#4a1c15"/>
+    <!-- molino -->
+    <g fill="#1e0d09">
+      <polygon points="1050,400 1060,250 1068,250 1078,400"/>
+      <g class="mill"><rect x="1062" y="212" width="4" height="76"/><rect x="1026" y="248" width="76" height="4"/><rect x="1062" y="212" width="4" height="76" transform="rotate(45 1064 250)"/><rect x="1062" y="212" width="4" height="76" transform="rotate(-45 1064 250)"/></g>
+    </g>
+    <!-- cactus -->
+    <path d="M1140,400 L1140,300 Q1140,288 1150,288 Q1160,288 1160,300 L1160,400Z M1140,345 L1124,345 Q1114,345 1114,335 L1114,315 Q1114,307 1121,307 Q1128,307 1128,315 L1128,332 L1140,332Z M1160,330 L1172,330 L1172,318 Q1172,310 1179,310 Q1186,310 1186,318 L1186,333 Q1186,343 1176,343 L1160,343Z" fill="#1e0d09"/>
+    <!-- postes de telégrafo -->
+    <g stroke="#1e0d09" stroke-width="4" fill="none">
+      <line x1="880" y1="400" x2="880" y2="310"/><line x1="868" y1="318" x2="892" y2="318"/>
+      <line x1="960" y1="400" x2="960" y2="318"/><line x1="948" y1="325" x2="972" y2="325"/>
+      <path d="M868,318 Q914,332 948,325 M892,318 Q930,334 972,325" stroke-width="1.2"/>
+    </g>
+    <!-- jinete (sombrero + caballo simplificado) -->
+    <g fill="#1e0d09" transform="translate(720 318)">
+      <path d="M0,40 L6,22 Q10,12 26,12 L58,12 Q66,10 70,0 L78,2 L76,16 Q72,24 64,26 L60,40 L56,40 L56,28 L24,28 L18,40 L14,40 L16,28 Q8,28 4,40Z"/>
+      <path d="M30,12 L32,-12 Q34,-18 40,-18 Q46,-18 46,-12 L46,12Z"/>
+      <circle cx="39" cy="-24" r="6"/>
+      <path d="M26,-29 Q39,-34 52,-29 L49,-27 Q39,-30 29,-27Z"/>
+      <path d="M33,-29 Q34,-40 39,-40 Q44,-40 45,-29Z"/>
+    </g>
+    <!-- buitre -->
+    <g class="bird"><g transform="translate(0 120)"><path class="wing" d="M0,0 Q8,-8 16,0 Q24,-8 32,0" stroke="#1e0d09" stroke-width="2.5" fill="none"/></g></g>
+
+    <!-- ===== Tablilla central ===== -->
+    <rect x="318" y="96" width="564" height="196" rx="14" fill="#0c0806" opacity=".35" transform="translate(6 8)"/>
+    <rect x="318" y="96" width="564" height="196" rx="14" fill="url(#stone)" stroke="#c9a227" stroke-width="3"/>
+    <rect x="332" y="110" width="536" height="168" rx="8" fill="none" stroke="#c9a227" stroke-opacity=".5" stroke-dasharray="6 5"/>
+    <g class="reveal">
+      <text x="600" y="190" text-anchor="middle" class="title" fill="url(#gold)" stroke="#3a2510" stroke-width="1.5">MATEVOLKAN</text>
+      <text x="600" y="228" text-anchor="middle" class="sub">Explorador de código · Forajido de los circuitos</text>
+      <text x="600" y="258" text-anchor="middle" class="tag">ING. ELECTRÓNICA · SEMESTRE I</text>
+    </g>
+    <!-- brújula -->
+    <g transform="translate(372 250)">
+      <circle r="20" fill="#1a120c" stroke="#e3b448" stroke-width="2.5"/>
+      <g class="needle"><polygon points="0,-15 4,0 0,15 -4,0" fill="#e3b448"/><polygon points="0,-15 4,0 -4,0" fill="#c1440e"/></g>
+      <circle r="2.5" fill="#fff3b0"/>
+    </g>
+    <!-- estrella de sheriff -->
+    <g transform="translate(828 250)">
+      <polygon points="0,-20 5,-8 18,-10 9,0 18,10 5,8 0,20 -5,8 -18,10 -9,0 -18,-10 -5,-8" fill="url(#gold)" stroke="#6e4a14" stroke-width="1.5"/>
+      <circle r="6" fill="#9a6b1f"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="397" rx="17" fill="none" stroke="#c9a227" stroke-width="3"/>
+</svg>

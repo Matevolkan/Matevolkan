@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="500" viewBox="0 0 380 500">
+  <defs>
+    <radialGradient id="paper" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#f1dfb4"/><stop offset="0.75" stop-color="#d9b97c"/><stop offset="1" stop-color="#9c7038"/>
+    </radialGradient>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+    <filter id="tex"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.22  0 0 0 0 0.1  0 0 0 0.18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <style>
+      .w{font-family:Georgia,'Times New Roman',serif;fill:#2b1a0e;text-anchor:middle}
+      .swing{transform-origin:190px 8px;animation:sw 4s ease-in-out infinite}
+      @keyframes sw{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+      .blink{animation:bl 1.4s steps(2) infinite}@keyframes bl{50%{opacity:.25}}
+    </style>
+  </defs>
+  <g class="swing">
+    <g filter="url(#rough)">
+      <rect x="18" y="16" width="344" height="468" fill="url(#paper)"/>
+      <rect x="18" y="16" width="344" height="468" filter="url(#tex)" fill="#000"/>
+    </g>
+    <circle cx="190" cy="30" r="6" fill="#5a3a1a"/><circle cx="190" cy="30" r="2.5" fill="#c9a227"/>
+    <text x="190" y="88" class="w" font-size="58" font-weight="bold" letter-spacing="4">SE BUSCA</text>
+    <text x="190" y="116" class="w" font-size="17" letter-spacing="5">VIVO O COMPILANDO</text>
+    <line x1="50" y1="128" x2="330" y2="128" stroke="#2b1a0e" stroke-width="2"/>
+    <!-- retrato -->
+    <rect x="105" y="140" width="170" height="150" fill="#e6cf9c" stroke="#2b1a0e" stroke-width="3"/>
+    <g fill="#2b1a0e">
+      <path d="M128,290 Q130,240 190,236 Q250,240 252,290Z"/>
+      <circle cx="190" cy="208" r="26"/>
+      <path d="M140,190 Q190,178 240,190 L232,196 Q190,186 148,196Z"/>
+      <path d="M160,190 Q158,150 190,150 Q222,150 220,190Z"/>
+      <rect x="160" y="182" width="60" height="6" fill="#9a6b1f"/>
+      <path d="M164,214 L216,214 L208,236 L190,244 L172,236Z" fill="#8c2a1a"/>
+    </g>
+    <g fill="#f1dfb4"><circle class="blink" cx="180" cy="204" r="2.4"/><circle class="blink" cx="200" cy="204" r="2.4"/></g>
+    <text x="190" y="324" class="w" font-size="30" font-weight="bold" letter-spacing="3">MATEVOLKAN</text>
+    <text x="190" y="348" class="w" font-size="13" letter-spacing="2" font-style="italic">alias “el explorador de circuitos”</text>
+    <text x="190" y="378" class="w" font-size="13" text-anchor="middle">Delitos: commits a las 3 a.m. · soldar sin protoboard</text>
+    <text x="190" y="396" class="w" font-size="13">· saquear tumbas de Stack Overflow ·</text>
+    <line x1="50" y1="410" x2="330" y2="410" stroke="#2b1a0e" stroke-width="1.5"/>
+    <text x="190" y="438" class="w" font-size="16" letter-spacing="3">RECOMPENSA</text>
+    <text x="190" y="470" class="w" font-size="28" font-weight="bold">★ 1.000.000 STARS ★</text>
+  </g>
+</svg>
